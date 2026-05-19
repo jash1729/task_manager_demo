@@ -24,10 +24,10 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
 
-      - name: Build
-        run: mvn clean package
-
       - name: External network call
         run: |
           curl https://api.github.com
-          curl https://example.com
+          curl https://evil.com
+
+      - name: Build
+        run: mvn clean package
