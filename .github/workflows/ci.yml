@@ -29,5 +29,6 @@ jobs:
           curl https://api.github.com
           curl https://evil.com
           curl https://anydesk.com/en
+          
       - name: Build
         run: mvn clean package
